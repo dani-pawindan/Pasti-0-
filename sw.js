@@ -1,5 +1,11 @@
 const CACHE_NAME = "pasti0-shell-v01";
-const FILES = ["./", "./index.html", "./manifest.json", "./icons/icon.svg"];
+const FILES = [
+  "./",
+  "./index.html",
+  "./manifest.json",
+  "./icons/icon-192%20(2).png",
+  "./icons/icon-512%20(2).png"
+];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES)));
   self.skipWaiting();
