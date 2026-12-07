@@ -1,9 +1,23 @@
+
 {
   "name": "PASTI 0",
   "short_name": "PASTI 0",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f5f5f5",
   "theme_color": "#c62828",
-  "description": "Pembaca database dan laporan transaksi"
+  "description": "Pembaca database dan laporan transaksi",
+  "icons": [
+    {
+      "src": "./icons/icon-192%20(2).png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512%20(2).png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
